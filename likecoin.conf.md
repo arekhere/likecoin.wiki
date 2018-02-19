@@ -1,3 +1,4 @@
+`
 # likecoin.conf configuration file. Lines beginning with # are comments.
 
 
@@ -112,3 +113,4 @@ paytxfee=0.00
 
 # Minimize to the system tray
 #minimizetotray=1
+`
